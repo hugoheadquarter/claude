@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Hangul - Interactive Korean Alphabet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">한글 Hangul Learner</h1>
+            <ul class="nav-menu">
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#consonants">Consonants</a></li>
+                <li><a href="#vowels">Vowels</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#practice">Practice</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Introduction Section -->
+        <section id="intro" class="section">
+            <h2>Welcome to Hangul Learning!</h2>
+            <div class="intro-content">
+                <p>Hangul (한글) is the Korean alphabet, created in 1443 by King Sejong the Great. It's one of the most scientific and easy-to-learn writing systems in the world!</p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h3>14 Consonants</h3>
+                        <p>Basic building blocks for Korean sounds</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>10 Vowels</h3>
+                        <p>Create beautiful Korean syllables</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Syllable Blocks</h3>
+                        <p>Combine consonants and vowels</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consonants Section -->
+        <section id="consonants" class="section">
+            <h2>Consonants (자음)</h2>
+            <p class="section-desc">Click on each character to hear the pronunciation and see examples!</p>
+            <div class="character-grid" id="consonantGrid"></div>
+        </section>
+
+        <!-- Vowels Section -->
+        <section id="vowels" class="section">
+            <h2>Vowels (모음)</h2>
+            <p class="section-desc">Click on each vowel to learn its sound!</p>
+            <div class="character-grid" id="vowelGrid"></div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section">
+            <h2>Test Your Knowledge</h2>
+            <div class="quiz-container">
+                <div id="quizQuestion" class="quiz-question"></div>
+                <div id="quizOptions" class="quiz-options"></div>
+                <div id="quizResult" class="quiz-result"></div>
+                <div class="quiz-controls">
+                    <button id="startQuiz" class="btn btn-primary">Start Quiz</button>
+                    <button id="nextQuestion" class="btn btn-secondary" style="display:none;">Next Question</button>
+                    <div class="quiz-score" id="quizScore"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section id="practice" class="section">
+            <h2>Syllable Builder</h2>
+            <p class="section-desc">Create Korean syllables by combining consonants and vowels!</p>
+            <div class="practice-container">
+                <div class="syllable-builder">
+                    <div class="builder-controls">
+                        <div class="control-group">
+                            <label>Initial Consonant:</label>
+                            <select id="initialConsonant" class="selector"></select>
+                        </div>
+                        <div class="control-group">
+                            <label>Vowel:</label>
+                            <select id="vowelSelect" class="selector"></select>
+                        </div>
+                        <div class="control-group">
+                            <label>Final Consonant (Optional):</label>
+                            <select id="finalConsonant" class="selector"></select>
+                        </div>
+                    </div>
+                    <div class="syllable-display">
+                        <div class="result-syllable" id="resultSyllable">?</div>
+                        <div class="result-romanization" id="resultRomanization">Select characters above</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Hangul Learner | Learn Korean the fun way!</p>
+    </footer>
+
+    <div id="characterModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-character" id="modalCharacter"></div>
+                <div class="modal-info">
+                    <h3 id="modalRomanization"></h3>
+                    <p id="modalExample"></p>
+                    <p id="modalDescription"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
